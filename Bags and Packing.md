@@ -1,4 +1,4 @@
-**Ibanez RG470AHM Upgrade – Parts Inventory**
+# Ibanez RG470AHM Upgrade – Parts Inventory
 
 **Bag 1 – Treble bleed**  
 1 nF (0.001 µF) capacitor in parallel with 150 kΩ resistor  
@@ -30,12 +30,14 @@ D-Tuna installed
 Standard FU2 trem arm  
 D'Addario NYXL 10-gauge strings
 
-**Pickups** (original packaging)  
+**Pickups** (original packaging)
+
 - Bridge: DiMarzio Tone Zone (F-spaced)  
 - Neck: DiMarzio Air Norton  
 - Middle: DiMarzio True Velvet (RWRP)
 
 **Notes**
+
 - Keep the stock 5-way switch and volume pot  
 - 5-way switch with auto-split on positions 2 and 4  
 - Push-pull tone pot splits both humbuckers  
