@@ -1,0 +1,43 @@
+**Ibanez RG470AHM Upgrade – Parts Inventory**
+
+**Bag 1 – Treble bleed**  
+1 nF (0.001 µF) capacitor in parallel with 150 kΩ resistor  
+Includes full Musiclily and eMagTech kits
+
+**Bag 2 – Tone capacitor**  
+0.022 µF film capacitor(s)
+
+**Bag 3 – Output jack**  
+Switchcraft #11
+
+**Bag 4 – Push-pull pot**  
+Banworks 500k audio-taper push-pull pot  
+Metric M8 / 18-spline shaft
+
+**Bag 5 – D-Tuna set screw**  
+EVH D-Tuna fine-tune grub screw  
+(Do not lose)
+
+**Bag 6 – FU2 hardware**  
+Springs, titanium posts, baseplate  
+Includes FU2 packing slip
+
+**Bag 7 – FU2 bridge**  
+Main FU2 tremolo unit  
+D-Tuna installed
+
+**Trem arm**  
+Standard arm (in guitar case or separate bag)
+
+**Pickups** (original packaging)  
+- Bridge: DiMarzio Tone Zone (F-spaced)  
+- Neck: DiMarzio Air Norton  
+- Middle: DiMarzio True Velvet (RWRP)
+
+**Notes**
+- 5-way switch with auto-split on positions 2 and 4  
+- Push-pull pot for additional coil-split options  
+- Prefer to keep D-Tuna while maintaining full floating bridge and pull-up range  
+- Clean and inspect nut slots during setup  
+- Brass block is heavier — adjust spring tension and Tremsetter as needed  
+- Full setup with 10-gauge strings

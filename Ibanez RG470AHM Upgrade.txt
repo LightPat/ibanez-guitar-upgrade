@@ -1,0 +1,57 @@
+**Ibanez RG470AHM Upgrade – Parts & Notes for Auburn Guitar**
+
+**Guitar:** 2017 Ibanez RG470AHM (Indonesia, Standard DL double-locking tremolo, HSH, Cosmo Black hardware). Player uses 10s. Serial: I 170404069.
+
+### Pickups (HSH with coil splitting)
+- **Bridge:** DiMarzio Tone Zone (F-spaced)
+- **Neck:** DiMarzio Air Norton
+- **Middle:** DiMarzio True Velvet DP175S (RWRP)
+
+### Wiring
+- 5-way switch with auto-split on positions 2 and 4 (hum-cancelling)
+- Push-pull **500k audio-taper** tone pot (metric M8 / 18-spline – Banworks) for additional coil-split options
+- Tone capacitor: **0.022 µF film**
+- Treble bleed on volume pot: **1 nF (0.001 µF) capacitor in parallel with 150 kΩ resistor**
+- Switchcraft #11 output jack
+
+### Hardware
+- **Full FU-Tone FU2 Build Your Own Bridge** (replaces the stock Standard DL)
+  - 6-string, Black
+  - 37 mm brass Big Block
+  - Black titanium saddle inserts
+  - Standard saddles
+  - Red HD noiseless springs
+  - Standard spring claw
+  - Titanium posts
+  - EVH D-Tuna (Black) — **see note below**
+  - Standard arm
+- Existing aftermarket Tremsetter (already installed — keep/rebalance as needed with the new springs)
+
+### D-Tuna note
+The FU2 will arrive with the D-Tuna installed. Player wants full pull-up range (Dragonforce-style) while keeping the bridge fully floating.
+
+**Preference is to keep the D-Tuna.** If the D-Tuna limits upward travel or there isn’t currently enough clearance for it to move freely, route a channel/relief as needed so the bridge can still run fully floating with the D-Tuna in place. Only remove the D-Tuna and replace it with a normal Floyd-style locking screw on the low-E saddle if it is not physically possible to leave the bridge fully floating with the D-Tuna installed (e.g., routing cannot provide the required clearance). Do not remove it solely because of limited stock clearance—route first if feasible.
+
+### Locking nut notes
+Return-to-pitch has been gradually worsening with heavy trem use. Player previously observed that when the guitar is way out after trem work, unlocking the nut often brings the strings mostly back in tune.
+
+**Slip test performed:** With nut locked, player plucked each string and pressed/deflected it between the nut and tuner. Pitch did **not** change on any string → the locking pads are holding and classic pad slippage is ruled out.
+
+The unlock-and-it-tunes behavior is therefore more likely residual friction/binding in the nut slots themselves and/or interaction with the worn Standard DL bridge not returning to a true zero. Full nut replacement is probably unnecessary, but please:
+
+- Thoroughly clean the nut slots and inspect for sharp edges, residue, or binding.
+- Confirm the nut is solidly mounted to the neck.
+- Verify proper string seating and break angle.
+- Re-check clamp torque after the new bridge is installed and the guitar is strung.
+
+The FU2 swap addresses the bridge-side wear (knife edges, posts, block, saddles) that has been the main progressive issue.
+
+### Setup notes
+- Full setup with 10-gauge strings
+- FU2 baseplate is slightly larger than a classic Original Floyd; minor route clearance work may be needed (FU-Tone confirmed fit after reviewing photos of the bridge and cavity)
+- Brass block is heavier than stock → expect to adjust spring tension and Tremsetter balance
+- Frets are fine — polish as usual during setup
+- Stock knobs should fit the new metric push-pull pot
+- Return-to-pitch has been gradually worsening (heavy trem use). The full FU2 swap addresses the bridge side of this; inspect and clean the nut slots as noted above during install
+
+All parts are ready for install. The FU2 is a Floyd-style replacement for the Standard DL route.
