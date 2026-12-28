@@ -1,6 +1,12 @@
 **Ibanez RG470AHM Upgrade – Parts & Notes for Auburn Guitar**
 
-**Guitar:** 2017 Ibanez RG470AHM (Indonesia, Standard DL double-locking tremolo, HSH, Cosmo Black hardware). Player uses 10s. Serial: I 170404069.
+**Guitar:** 2017 Ibanez RG470AHM (Indonesia, Standard DL double-locking tremolo, HSH, Cosmo Black hardware). Player uses D'Addario NYXL 10s in standard tuning. Serial: I 170404069.
+
+### Goals
+- A versatile guitar for shredding and heavy whammy use, with as wide a range of tones as practical
+- **Tuning stability is the top priority.** Oblique bends should stay in tune. The player will adapt to a stiffer trem arm to get that stability.
+- Keep the full pull-up range of the current setup
+- Drop D with the D-Tuna would be nice, but it is optional
 
 ### Pickups (HSH with coil splitting)
 - **Bridge:** DiMarzio Tone Zone (F-spaced)
@@ -8,11 +14,25 @@
 - **Middle:** DiMarzio True Velvet DP175S (RWRP)
 
 ### Wiring
-- 5-way switch with auto-split on positions 2 and 4 (hum-cancelling)
-- Push-pull **500k audio-taper** tone pot (metric M8 / 18-spline – Banworks) for additional coil-split options
+- Keep the stock 5-way switch and stock volume pot
+- Push-pull **500k audio-taper** tone pot (metric M8 / 18-spline – Banworks) to split both humbuckers
 - Tone capacitor: **0.022 µF film**
 - Treble bleed on volume pot: **1 nF (0.001 µF) capacitor in parallel with 150 kΩ resistor**
 - Switchcraft #11 output jack
+- Two treble-bleed kits and two sets of tone capacitors are supplied. Use whichever gives the best result.
+
+| Position | Push-pull down | Push-pull up |
+| --- | --- | --- |
+| 1 | Bridge humbucker (series) | Bridge split |
+| 2 | Bridge split + middle (hum-cancelling) | Same as down |
+| 3 | Middle single coil | Same as down |
+| 4 | Neck split + middle (hum-cancelling) | Same as down |
+| 5 | Neck humbucker (series) | Neck split |
+
+- When split, leave the **north/slug coil** (red and black leads) active on both humbuckers so positions 2 and 4 hum-cancel with the DP175S. This follows DiMarzio's HSH diagram: red to hot, green and bare to ground, and the joined black and white leads grounded to split.
+- DiMarzio HSH reference: https://www.dimarzio.com/media/1608
+- Mount the humbuckers in the standard orientation (screws facing outward) unless you hear a better result with one rotated 180°.
+- Please confirm that positions 2 and 4 are in phase and hum-cancelling.
 
 ### Hardware
 - **Full FU-Tone FU2 Build Your Own Bridge** (replaces the stock Standard DL)
@@ -25,12 +45,25 @@
   - Titanium posts
   - EVH D-Tuna (Black) — **see note below**
   - Standard arm
-- Existing aftermarket Tremsetter (already installed — keep/rebalance as needed with the new springs)
+- Existing **Hipshot Tremsetter** (already installed — keep and rebalance with the new bridge)
+
+### Tremsetter
+- Set the Tremsetter for maximum tuning stability. A stiffer arm is acceptable.
+- Oblique bends currently stay mostly in tune. Please fine-tune this so they stay in tune as well as possible.
+- Flutter is not a priority.
+- Confirm the Tremsetter rod hooks securely into the new block and moves freely through the full range of travel.
+- Keep the Tremsetter's claw hooks if they are needed. The new FU2 claw can be left unused.
 
 ### D-Tuna note
 The FU2 will arrive with the D-Tuna installed. Player wants full pull-up range (Dragonforce-style) while keeping the bridge fully floating.
 
-**Preference is to keep the D-Tuna.** If the D-Tuna limits upward travel or there isn’t currently enough clearance for it to move freely, route a channel/relief as needed so the bridge can still run fully floating with the D-Tuna in place. Only remove the D-Tuna and replace it with a normal Floyd-style locking screw on the low-E saddle if it is not physically possible to leave the bridge fully floating with the D-Tuna installed (e.g., routing cannot provide the required clearance). Do not remove it solely because of limited stock clearance—route first if feasible.
+**Please aim for a usable drop D.** The other strings should stay in tune when the D-Tuna is engaged, with the Tremsetter holding the bridge at its neutral point.
+
+If the D-Tuna limits upward travel or there isn't currently enough clearance for it to move freely, route a channel/relief as needed so the bridge can still run fully floating with the D-Tuna in place. Do not remove it solely because of limited stock clearance—route first if feasible.
+
+Remove the D-Tuna and replace it with a normal Floyd-style locking screw on the low-E saddle if either of these applies:
+- A usable drop D is not possible
+- The D-Tuna still limits pull-up after routing
 
 ### Locking nut notes
 Return-to-pitch has been gradually worsening with heavy trem use. Player previously observed that when the guitar is way out after trem work, unlocking the nut often brings the strings mostly back in tune.
@@ -47,11 +80,16 @@ The unlock-and-it-tunes behavior is therefore more likely residual friction/bind
 The FU2 swap addresses the bridge-side wear (knife edges, posts, block, saddles) that has been the main progressive issue.
 
 ### Setup notes
-- Full setup with 10-gauge strings
+- Full setup with the D'Addario NYXL 10s in the guitar case, in standard tuning
+- **Match the current setup.** The action is low enough to shred and the pull-up range is where the player wants it. Please record the current action and bridge float before taking it apart.
+- No other setup preferences. Use your judgment for relief, intonation, and pickup height.
 - FU2 baseplate is slightly larger than a classic Original Floyd; minor route clearance work may be needed (FU-Tone confirmed fit after reviewing photos of the bridge and cavity)
-- Brass block is heavier than stock → expect to adjust spring tension and Tremsetter balance
+- **Routing:** You may remove as much wood as needed to get the desired function. Keep it looking as clean as practical, but function comes first.
+- Adjust spring tension and Tremsetter balance for the new bridge and the red HD springs
 - Frets are fine — polish as usual during setup
 - Stock knobs should fit the new metric push-pull pot
-- Return-to-pitch has been gradually worsening (heavy trem use). The full FU2 swap addresses the bridge side of this; inspect and clean the nut slots as noted above during install
+
+### Return of parts
+Please return all removed parts to the player.
 
 All parts are ready for install. The FU2 is a Floyd-style replacement for the Standard DL route.

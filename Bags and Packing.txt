@@ -19,15 +19,16 @@ EVH D-Tuna fine-tune grub screw
 (Do not lose)
 
 **Bag 6 – FU2 hardware**  
-Springs, titanium posts, baseplate  
+Springs, titanium posts, spring claw  
 Includes FU2 packing slip
 
 **Bag 7 – FU2 bridge**  
-Main FU2 tremolo unit  
+Assembled FU2 bridge  
 D-Tuna installed
 
-**Trem arm**  
-Standard arm (in guitar case or separate bag)
+**In the guitar case**  
+Standard FU2 trem arm  
+D'Addario NYXL 10-gauge strings
 
 **Pickups** (original packaging)  
 - Bridge: DiMarzio Tone Zone (F-spaced)  
@@ -35,9 +36,12 @@ Standard arm (in guitar case or separate bag)
 - Middle: DiMarzio True Velvet (RWRP)
 
 **Notes**
+- Keep the stock 5-way switch and volume pot  
 - 5-way switch with auto-split on positions 2 and 4  
-- Push-pull pot for additional coil-split options  
-- Prefer to keep D-Tuna while maintaining full floating bridge and pull-up range  
+- Push-pull tone pot splits both humbuckers  
+- Tuning stability is the top priority  
+- Keep the D-Tuna if drop D is usable and pull-up stays full  
 - Clean and inspect nut slots during setup  
-- Brass block is heavier — adjust spring tension and Tremsetter as needed  
-- Full setup with 10-gauge strings
+- Adjust spring tension and the Hipshot Tremsetter for the new bridge  
+- Full setup with NYXL 10s in standard tuning, matching the current setup  
+- Return all removed parts
