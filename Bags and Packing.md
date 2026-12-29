@@ -29,7 +29,7 @@ Standard spring claw
 Small bag with the long D-Tuna string lock screw and the D-Tuna Allen key  
 Includes FU2 packing slip  
 Reuse the guitar's existing post bushings  
-If the D-Tuna comes off, reuse the stock low-E locking screw
+If the D-Tuna comes off, use a new standard-length FU-Tone locking screw. Do not reuse the stock screw.
 
 **Bag 7 – FU2 bridge**  
 Assembled FU2 bridge  

@@ -63,7 +63,7 @@ The D-Tuna is installed on the bridge. Player wants full pull-up range (Dragonfo
 
 If the D-Tuna limits upward travel or there isn't currently enough clearance for it to move freely, route a channel/relief as needed so the bridge can still run fully floating with the D-Tuna in place. Do not remove it solely because of limited stock clearance—route first if feasible.
 
-The long D-Tuna string lock screw and its Allen key are in the FU2 hardware bag. No spare standard locking screw was supplied. If the D-Tuna has to come off, use the low-E locking screw from the stock Standard DL bridge. Remove the D-Tuna if either of these applies:
+The long D-Tuna string lock screw and its Allen key are in the FU2 hardware bag. No spare standard locking screw was supplied. If the D-Tuna has to come off, do not reuse the screw from the stock bridge. Use a standard-length FU-Tone locking screw. FU-Tone sells these, including a black titanium set of 6: https://www.fu-tone.com/product/titanium-string-lock-screw-set-6-black-2. Please call or text before ordering. Remove the D-Tuna if either of these applies:
 - A usable drop D is not possible
 - The D-Tuna still limits pull-up after routing
 
