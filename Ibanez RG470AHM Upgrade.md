@@ -2,6 +2,8 @@
 
 **Guitar:** 2017 Ibanez RG470AHM (Indonesia, Standard DL double-locking tremolo, HSH, Cosmo Black hardware). Player uses D'Addario NYXL 10s in standard tuning. Serial: I 170404069.
 
+**Contact:** Patrick Seeman. Call or text 216-407-3323. Email patseem189@gmail.com. Please call or text if anything needed for the job is missing.
+
 ## Goals
 - A versatile guitar for shredding and heavy whammy use, with as wide a range of tones as practical
 - **Tuning stability is the top priority.** Oblique bends should stay in tune. The player will adapt to a stiffer trem arm to get that stability.

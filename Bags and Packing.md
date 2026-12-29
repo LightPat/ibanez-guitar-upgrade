@@ -8,11 +8,13 @@ Includes full Musiclily and eMagTech kits
 0.022 µF film capacitor(s)
 
 **Bag 3 – Output jack**  
-Switchcraft #11
+Switchcraft #11  
+Still in the mail
 
 **Bag 4 – Push-pull pot**  
 Banworks 500k audio-taper push-pull pot  
-Metric M8 / 18-spline shaft
+Metric M8 / 18-spline shaft  
+Includes the mounting nut and washer
 
 **Bag 5 – D-Tuna set screw**  
 EVH D-Tuna fine-tune grub screw  
