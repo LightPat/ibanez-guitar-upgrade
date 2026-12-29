@@ -42,7 +42,7 @@
   - Standard saddles
   - Red HD noiseless springs
   - Standard spring claw
-  - Titanium posts
+  - Titanium posts, screwed into the guitar's existing post bushings
   - EVH D-Tuna (Black) — **see note below**
   - Standard arm
 - Existing **Hipshot Tremsetter** (already installed — keep and rebalance with the new bridge)
@@ -55,13 +55,13 @@
 - Keep the Tremsetter's claw hooks if they are needed. The new FU2 claw can be left unused.
 
 ## D-Tuna note
-The FU2 will arrive with the D-Tuna installed. Player wants full pull-up range (Dragonforce-style) while keeping the bridge fully floating.
+The D-Tuna is installed on the bridge. Player wants full pull-up range (Dragonforce-style) while keeping the bridge fully floating.
 
 **Please aim for a usable drop D.** The other strings should stay in tune when the D-Tuna is engaged, with the Tremsetter holding the bridge at its neutral point.
 
 If the D-Tuna limits upward travel or there isn't currently enough clearance for it to move freely, route a channel/relief as needed so the bridge can still run fully floating with the D-Tuna in place. Do not remove it solely because of limited stock clearance—route first if feasible.
 
-Remove the D-Tuna and replace it with a normal Floyd-style locking screw on the low-E saddle if either of these applies:
+The long D-Tuna string lock screw and its Allen key are in the FU2 hardware bag. No spare standard locking screw was supplied. If the D-Tuna has to come off, use the low-E locking screw from the stock Standard DL bridge. Remove the D-Tuna if either of these applies:
 - A usable drop D is not possible
 - The D-Tuna still limits pull-up after routing
 

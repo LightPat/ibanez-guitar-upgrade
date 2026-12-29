@@ -19,8 +19,15 @@ EVH D-Tuna fine-tune grub screw
 (Do not lose)
 
 **Bag 6 – FU2 hardware**  
-Springs, titanium posts, spring claw  
-Includes FU2 packing slip
+2 titanium posts  
+3 red HD noiseless springs  
+Standard spring claw  
+2 claw screws  
+2 Allen keys  
+Small bag with the long D-Tuna string lock screw and the D-Tuna Allen key  
+Includes FU2 packing slip  
+Reuse the guitar's existing post bushings  
+If the D-Tuna comes off, reuse the stock low-E locking screw
 
 **Bag 7 – FU2 bridge**  
 Assembled FU2 bridge  
