@@ -39,9 +39,11 @@ D'Addario NYXL 10-gauge strings
 
 **Pickups** (original packaging)
 
-- Bridge: DiMarzio Tone Zone (F-spaced)  
-- Neck: DiMarzio Air Norton  
-- Middle: DiMarzio True Velvet (RWRP)
+- Bridge: DiMarzio Tone Zone DP155 (F-spaced), with its mounting screws and springs, including spares  
+- Neck: DiMarzio Air Norton DP193, with its mounting screws and springs, including spares  
+- Middle: DiMarzio True Velvet DP175S (RWRP), still in the mail  
+- Keep each humbucker's screws and springs with that pickup. The screw lengths differ.  
+- Keep the stock pickup rings and ring screws on the guitar.
 
 **Notes**
 
