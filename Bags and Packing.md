@@ -7,7 +7,7 @@ Musiclily and eMagTech kits. 0.001 µF + 150 kΩ.
 0.022 µF film capacitors
 
 **Bag 3 – Output jack**  
-Switchcraft #11. Still in the mail.
+Switchcraft #11, with nut and washer. A spare jack is available from the 2-pack.
 
 **Bag 4 – Push-pull pot**  
 Banworks 500k audio, metric M8 / 18-spline, with nut and washer
