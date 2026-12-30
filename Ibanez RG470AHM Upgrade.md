@@ -48,5 +48,8 @@ Match the current action and pull-up. The NYXL 10s are in the case. Please note 
 
 The FU2 baseplate is slightly larger than the stock route. You may remove as much wood as needed. Function comes first.
 
+## Finish
+There is a nick on the treble-side edge of the body, on the lower horn by the volume knob. Please repair it if possible. See `photos/nick-location.jpg` and `photos/nick-closeup.jpg`.
+
 ## Parts
-Please return all removed parts.
+Please return all removed parts. The string bags are reusable. Please do not throw them away.

@@ -28,7 +28,7 @@ Assembled FU2 with D-Tuna installed
 
 **Guitar case**  
 FU2 trem arm  
-D'Addario NYXL 10s
+D'Addario NYXL 10s, in reusable anti-varnish bags. Please do not throw the bags away.
 
 **Pickups**
 - Bridge: DiMarzio Tone Zone DP155, F-spaced, with screws and springs
