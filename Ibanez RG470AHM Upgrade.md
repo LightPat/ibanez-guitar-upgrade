@@ -18,10 +18,10 @@
 Keep the stock 5-way switch and volume pot.
 
 - Tone: Banworks 500k audio push-pull, splits both humbuckers
-- Tone cap: 0.022 µF
+- Tone cap: 0.022 µF. Prefer the red capacitors.
 - Treble bleed: 0.001 µF in parallel with 150 kΩ
 - Jack: Switchcraft #11
-- Two treble-bleed kits and two sets of tone caps are supplied. Use whichever you prefer.
+- Two treble-bleed kits are supplied. Use either one.
 
 | Position | Push-pull down | Push-pull up |
 | --- | --- | --- |

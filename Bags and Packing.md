@@ -1,10 +1,14 @@
 # Parts Inventory
 
 **Bag 1 – Treble bleed**  
-Musiclily and eMagTech kits. 0.001 µF + 150 kΩ.
+Both are 0.001 µF + 150 kΩ. Use either one.
+- Musiclily Pro: 1 preassembled mod
+- eMagTech: green capacitors and loose 150 kΩ resistors
 
-**Bag 2 – Tone capacitor**  
-0.022 µF film capacitors
+**Bag 2 – Tone capacitors**  
+Both are 0.022 µF. Prefer the red ones.
+- Red/orange: Phrilam
+- Green: Sound harbor
 
 **Bag 3 – Output jack**  
 Switchcraft #11, with nut and washer. A spare jack is available from the 2-pack.
