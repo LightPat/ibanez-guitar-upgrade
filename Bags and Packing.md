@@ -6,7 +6,7 @@ Both are 0.001 µF + 150 kΩ. Use either one.
 - eMagTech: green capacitors and loose 150 kΩ resistors
 
 **Bag 2 – Tone capacitors**  
-Both are 0.022 µF. Prefer the red ones.
+Both are 0.022 µF. Use either set.
 - Red/orange: Phrilam
 - Green: Sound harbor
 
@@ -37,5 +37,5 @@ D'Addario NYXL 10s, in reusable anti-varnish bags. Please do not throw the bags 
 **Pickups**
 - Bridge: DiMarzio Tone Zone DP155, F-spaced, with screws and springs
 - Neck: DiMarzio Air Norton DP193, with screws and springs
-- Middle: DiMarzio True Velvet DP175S, still in the mail
+- Middle: DiMarzio True Velvet DP175S, with screws and springs
 - Keep each pickup's screws and springs with that pickup

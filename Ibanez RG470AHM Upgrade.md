@@ -18,20 +18,20 @@
 Keep the stock 5-way switch and volume pot.
 
 - Tone: Banworks 500k audio push-pull, splits both humbuckers
-- Tone cap: 0.022 µF. Prefer the red capacitors.
+- Tone cap: 0.022 µF. Use either set.
 - Treble bleed: 0.001 µF in parallel with 150 kΩ
 - Jack: Switchcraft #11
 - Two treble-bleed kits are supplied. Use either one.
 
-| Position | Push-pull down | Push-pull up |
+| Switch position | Push-pull down | Push-pull up |
 | --- | --- | --- |
-| 1 | Bridge | Bridge split |
-| 2 | Bridge split + middle | Same |
-| 3 | Middle | Same |
-| 4 | Neck split + middle | Same |
-| 5 | Neck | Neck split |
+| Neck | Neck | Neck split |
+| Neck + middle | Neck split + middle | Same |
+| Middle | Middle | Same |
+| Bridge + middle | Bridge split + middle | Same |
+| Bridge | Bridge | Bridge split |
 
-When split, leave the slug coil active so positions 2 and 4 cancel hum with the DP175S. DiMarzio diagram: https://www.dimarzio.com/media/1608
+The DiMarzio diagram covers the push-pull-down wiring. Add the push-pull so both humbuckers also split in the neck and bridge positions. When split, leave the slug coil active so the in-between positions cancel hum with the DP175S.
 
 ## Bridge
 FU-Tone FU2, black, 37 mm brass block, titanium posts and saddle inserts, red HD springs. Reuse the existing post bushings.
